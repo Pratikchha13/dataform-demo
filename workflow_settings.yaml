@@ -1,0 +1,4 @@
+defaultProject: project-db8a7cf4-8090-43f1-ad9
+defaultDataset: dataform_demo
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.42
